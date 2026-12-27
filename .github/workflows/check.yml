@@ -19,7 +19,7 @@ jobs:
         lint-tool: [ test, detekt, ktlintCheck ]
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - name: Setup JDK
         uses: actions/setup-java@v5
